@@ -1,0 +1,199 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: "Courier New", Courier, monospace;
+  background-color: #ffffff;
+  background-image:
+    linear-gradient(to right, #eaeaea 1px, transparent 1px),
+    linear-gradient(to bottom, #eaeaea 1px, transparent 1px);
+  background-size: 24px 24px;
+  color: #111111;
+}
+
+.app-container {
+  max-width: 1080px;
+  margin: 0 auto;
+  background: #ffffff;
+  border: 3px solid #111111;
+  box-shadow: 8px 8px 0 #111111;
+  padding: 24px;
+}
+
+.app-header {
+  border-bottom: 2px solid #111111;
+  padding-bottom: 16px;
+  margin-bottom: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 1.45rem;
+  text-transform: uppercase;
+}
+
+.app-header p {
+  margin: 4px 0 0;
+  font-size: 0.85rem;
+  color: #555555;
+}
+
+.btn {
+  font-family: inherit;
+  font-size: 0.85rem;
+  font-weight: bold;
+  padding: 8px 14px;
+  border: 2px solid #111111;
+  background: #ffffff;
+  color: #111111;
+  cursor: pointer;
+  text-transform: uppercase;
+}
+
+.btn:hover {
+  background: #111111;
+  color: #ffffff;
+}
+
+.btn-primary {
+  background: #111111;
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background: #333333;
+}
+
+.tabs-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 24px;
+  border-bottom: 2px solid #111111;
+  padding-bottom: 12px;
+}
+
+.tab-btn.active {
+  background: #111111;
+  color: #ffffff;
+}
+
+.circuit-layout {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.node-box {
+  width: 100%;
+  max-width: 580px;
+  border: 3px solid #111111;
+  background: #ffffff;
+  padding: 14px;
+}
+
+.pipe {
+  text-align: center;
+  font-weight: bold;
+  line-height: 1.1;
+  user-select: none;
+}
+
+.chambers-frame {
+  width: 100%;
+  border: 3px double #111111;
+  padding: 20px;
+  position: relative;
+  background: #ffffff;
+}
+
+.frame-tag {
+  position: absolute;
+  top: -10px;
+  left: 16px;
+  background: #ffffff;
+  padding: 0 8px;
+  font-size: 0.75rem;
+  font-weight: bold;
+}
+
+.chambers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.chamber-card {
+  border: 2px solid #111111;
+  border-radius: 16px;
+  padding: 14px;
+  background: #fafafa;
+}
+
+.chamber-badge {
+  display: inline-block;
+  border: 1.5px solid #111111;
+  padding: 2px 6px;
+  font-size: 0.7rem;
+  font-weight: bold;
+  margin-bottom: 6px;
+  background: #ffffff;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.hint {
+  display: block;
+  font-size: 0.78rem;
+  color: #555555;
+  margin-bottom: 8px;
+}
+
+textarea,
+select {
+  width: 100%;
+  font-family: inherit;
+  font-size: 0.88rem;
+  padding: 8px;
+  border: 1.5px solid #111111;
+  background: #ffffff;
+  color: #111111;
+  resize: vertical;
+}
+
+.meta-bar {
+  width: 100%;
+  margin-top: 16px;
+  padding: 14px;
+  border: 2px dashed #111111;
+  background: #fafafa;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.status-banner {
+  padding: 10px 14px;
+  border: 2px solid #111111;
+  background: #f2f2f2;
+  margin-bottom: 16px;
+  font-weight: bold;
+  font-size: 0.85rem;
+}

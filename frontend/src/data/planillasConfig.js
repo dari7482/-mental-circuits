@@ -1,0 +1,117 @@
+export const PLANILLAS = [
+    {
+        id: 'general',
+        tab: '1. Mapa General',
+        titulo: 'MI MAPA MENTAL: CIRCUITO DE RESPUESTA',
+        subtitulo: 'Completa el recorrido completo desde el estímulo hasta la acción',
+        marco: 'CÁMARA CEREBRAL CENTRAL (CONEXIONES INTERNAS)',
+        entrada: {
+            campo: 'entrada',
+            label: 'Entrada / Emoción / Estímulo',
+            hint: '¿Qué situación, emoción o bolita entró por la tubería?',
+        },
+        camaras: [
+            { codigo: 'CÁMARA 01', campo: 'percepcion', label: 'Percepción', hint: '¿Cómo interpretaste o sentiste lo que pasó?' },
+            { codigo: 'CÁMARA 02', campo: 'memoria', label: 'Memoria / Hábito', hint: '¿Qué recuerdo o rutina automática se activó?' },
+            { codigo: 'CÁMARA 03', campo: 'pensamientos', label: 'Pensamientos / Interpretación', hint: '¿Qué frases o excusas aparecieron en tu mente?' },
+            { codigo: 'CÁMARA 04', campo: 'disparadores', label: 'Disparadores / Impulso', hint: '¿Qué detonó la urgencia de actuar?' },
+        ],
+        salida: {
+            campo: 'salida',
+            label: 'Recompensa / Respuesta Final',
+            hint: '¿Cuál fue el resultado o conducta final?',
+        },
+    },
+    {
+        id: 'subsistemaPercepcion',
+        tab: '2. Percepción',
+        titulo: 'SUBSISTEMA: PERCEPCIÓN',
+        subtitulo: 'Cómo filtramos y traducimos lo que entra antes de reaccionar',
+        marco: 'CÁMARA DE FILTRADO Y TRADUCCIÓN',
+        entrada: {
+            campo: 'datoCrudo',
+            label: 'Entrada / Dato Crudo',
+            hint: '¿Qué ocurrió objetivamente antes de cualquier juicio?',
+        },
+        camaras: [
+            { codigo: 'FILTRO A', campo: 'radarCorporal', label: 'Radar Corporal', hint: 'Sensaciones físicas (cansancio, tensión, vacío, hambre real)' },
+            { codigo: 'FILTRO B', campo: 'selectorFoco', label: 'Selector de Foco', hint: '¿Qué parte de la escena atendiste y qué ignoraste?' },
+            { codigo: 'FILTRO C', campo: 'etiquetador', label: 'Etiquetador', hint: 'Significado automático o título que le pusiste' },
+            { codigo: 'FILTRO D', campo: 'valvulaPresion', label: 'Válvula de Presión', hint: 'Nivel de alerta o urgencia percibida (1 al 10)' },
+        ],
+        salida: {
+            campo: 'percepcionTenida',
+            label: 'Salida / Percepción Teñida',
+            hint: '¿Qué interpretación cargada viaja hacia el resto del circuito?',
+        },
+    },
+    {
+        id: 'subsistemaMemoria',
+        tab: '3. Memoria',
+        titulo: 'SUBSISTEMA: MEMORIA / HÁBITO',
+        subtitulo: 'Cómo el pasado activa respuestas automáticas de alivio',
+        marco: 'ARCHIVO Y CIRCUITOS DE MEMORIA',
+        entrada: {
+            campo: 'percepcionTenida',
+            label: 'Entrada / Percepción Teñida',
+            hint: '¿Qué señal emocional llega desde Percepción?',
+        },
+        camaras: [
+            { codigo: 'MÓDULO A', campo: 'archivoEmocional', label: 'Archivo Emocional', hint: 'Recuerdos o momentos parecidos del pasado' },
+            { codigo: 'MÓDULO B', campo: 'rutaAutomatica', label: 'Ruta Automática', hint: '¿Qué hiciste antes en situaciones iguales para calmarte?' },
+            { codigo: 'MÓDULO C', campo: 'promesaAlivio', label: 'Promesa de Alivio', hint: '¿Qué recompensa o calma espera obtener el cerebro?' },
+            { codigo: 'MÓDULO D', campo: 'pilotoAutomatico', label: 'Piloto Automático', hint: '¿Qué tan rápido se ejecutó sin pensarlo?' },
+        ],
+        salida: {
+            campo: 'senalHabito',
+            label: 'Salida / Señal de Hábito',
+            hint: '¿Qué orden o costumbre se envía hacia Disparadores?',
+        },
+    },
+    {
+        id: 'subsistemaPensamientos',
+        tab: '4. Pensamientos',
+        titulo: 'SUBSISTEMA: PENSAMIENTOS / INTERPRETACIÓN',
+        subtitulo: 'Cómo la mente construye relatos, excusas o juicios alrededor de lo que sentís',
+        marco: 'CÁMARA DE PROCESAMIENTO COGNITIVO',
+        entrada: {
+            campo: 'entrada',
+            label: 'Entrada / Percepción y Memoria',
+            hint: '¿Qué idea o sensación llega desde las cámaras anteriores?',
+        },
+        camaras: [
+            { codigo: 'NODO A', campo: 'pensamientoAutomatico', label: 'Pensamiento Automático', hint: 'La primera frase exacta que apareció en tu cabeza' },
+            { codigo: 'NODO B', campo: 'justificacion', label: 'Justificación / Permiso', hint: 'Excusas para ceder ("me lo merezco", "ya fue")' },
+            { codigo: 'NODO C', campo: 'autocritica', label: 'Autocrítica / Culpa', hint: 'Juicios duros que aumentan el malestar' },
+            { codigo: 'NODO D', campo: 'visionAlternativa', label: 'Visión Alternativa', hint: 'Otra forma más amable o realista de leer la situación' },
+        ],
+        salida: {
+            campo: 'relatoFinal',
+            label: 'Salida / Relato Final',
+            hint: '¿Qué conclusión termina empujando o frenando el impulso?',
+        },
+    },
+    {
+        id: 'subsistemaDisparadores',
+        tab: '5. Disparadores',
+        titulo: 'SUBSISTEMA: DISPARADORES / IMPULSO',
+        subtitulo: 'Cómo una señal interna se convierte en urgencia de actuar',
+        marco: 'CÁMARA DE ACTIVACIÓN DEL IMPULSO',
+        entrada: {
+            campo: 'senalHabito',
+            label: 'Entrada / Señal de Hábito',
+            hint: '¿Qué impulso llega desde Memoria y Pensamientos?',
+        },
+        camaras: [
+            { codigo: 'VÁLVULA A', campo: 'detonanteInmediato', label: 'Detonante Inmediato', hint: 'Hora del día, lugar o estímulo que enciende' },
+            { codigo: 'VÁLVULA B', campo: 'tensionFisica', label: 'Tensión Física', hint: '¿Dónde sentís la ansiedad o inquietud en el cuerpo?' },
+            { codigo: 'VÁLVULA C', campo: 'urgencia', label: 'Urgencia / Impulso', hint: 'Necesidad de alivio inmediato' },
+            { codigo: 'VÁLVULA D', campo: 'frenoDesvio', label: 'Freno o Desvío', hint: '¿Qué pausa o ruta alternativa podés probar?' },
+        ],
+        salida: {
+            campo: 'accionEjecutada',
+            label: 'Salida / Acción Ejecutada',
+            hint: '¿Qué acción terminó ocurriendo (recompensa habitual o desvío)?',
+        },
+    },
+];
